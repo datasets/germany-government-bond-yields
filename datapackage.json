@@ -14,7 +14,7 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "path": "https://www.bundesbank.de/en/homepage/terms-of-use",
+      "path": "https://www.bundesbank.de/en/homepage/user-information/terms-of-use-642972?index=6",
       "title": "DataHub's compilation is CC BY 4.0. The Bundesbank's statistics may be reused free of charge, commercially too, if the source is quoted (\"Source: Deutsche Bundesbank\") and the figures are not modified"
     }
   ],
@@ -66,47 +66,47 @@
           {
             "name": "yield_1_year",
             "type": "number",
-            "description": "Yield on a German government bond with 1 year left to run, % a year. Worked out by the Bundesbank from market prices."
+            "description": "Yield on a German government bond with 1 year left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end."
           },
           {
             "name": "yield_2_year",
             "type": "number",
-            "description": "Yield on a German government bond with 2 years left to run, % a year. Worked out by the Bundesbank from market prices."
+            "description": "Yield on a German government bond with 2 years left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end."
           },
           {
             "name": "yield_3_year",
             "type": "number",
-            "description": "Yield on a German government bond with 3 years left to run, % a year. Worked out by the Bundesbank from market prices."
+            "description": "Yield on a German government bond with 3 years left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end."
           },
           {
             "name": "yield_5_year",
             "type": "number",
-            "description": "Yield on a German government bond with 5 years left to run, % a year. Worked out by the Bundesbank from market prices."
+            "description": "Yield on a German government bond with 5 years left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end."
           },
           {
             "name": "yield_7_year",
             "type": "number",
-            "description": "Yield on a German government bond with 7 years left to run, % a year. Worked out by the Bundesbank from market prices."
+            "description": "Yield on a German government bond with 7 years left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end."
           },
           {
             "name": "yield_10_year",
             "type": "number",
-            "description": "Yield on a German government bond with 10 years left to run, % a year. Worked out by the Bundesbank from market prices."
+            "description": "Yield on a German government bond with 10 years left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end."
           },
           {
             "name": "yield_15_year",
             "type": "number",
-            "description": "Yield on a German government bond with 15 years left to run, % a year. Worked out by the Bundesbank from market prices."
+            "description": "Yield on a German government bond with 15 years left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end."
           },
           {
             "name": "yield_20_year",
             "type": "number",
-            "description": "Yield on a German government bond with 20 years left to run, % a year. Worked out by the Bundesbank from market prices."
+            "description": "Yield on a German government bond with 20 years left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end."
           },
           {
             "name": "yield_30_year",
             "type": "number",
-            "description": "Yield on a German government bond with 30 years left to run, % a year. Worked out by the Bundesbank from market prices. From August 2000."
+            "description": "Yield on a German government bond with 30 years left to run, % a year. Worked out by the Bundesbank from market prices, for a bond that pays all its interest at the end. From August 2000."
           }
         ]
       }
@@ -130,47 +130,47 @@
           {
             "name": "yield_1_year",
             "type": "number",
-            "description": "Yield on a German government bond with 1 year left to run, % a year. As published by the Bundesbank for the month."
+            "description": "Yield on a German government bond with 1 year left to run, % a year. At the end of the month, as published by the Bundesbank."
           },
           {
             "name": "yield_2_year",
             "type": "number",
-            "description": "Yield on a German government bond with 2 years left to run, % a year. As published by the Bundesbank for the month."
+            "description": "Yield on a German government bond with 2 years left to run, % a year. At the end of the month, as published by the Bundesbank."
           },
           {
             "name": "yield_3_year",
             "type": "number",
-            "description": "Yield on a German government bond with 3 years left to run, % a year. As published by the Bundesbank for the month."
+            "description": "Yield on a German government bond with 3 years left to run, % a year. At the end of the month, as published by the Bundesbank."
           },
           {
             "name": "yield_5_year",
             "type": "number",
-            "description": "Yield on a German government bond with 5 years left to run, % a year. As published by the Bundesbank for the month."
+            "description": "Yield on a German government bond with 5 years left to run, % a year. At the end of the month, as published by the Bundesbank."
           },
           {
             "name": "yield_7_year",
             "type": "number",
-            "description": "Yield on a German government bond with 7 years left to run, % a year. As published by the Bundesbank for the month."
+            "description": "Yield on a German government bond with 7 years left to run, % a year. At the end of the month, as published by the Bundesbank."
           },
           {
             "name": "yield_10_year",
             "type": "number",
-            "description": "Yield on a German government bond with 10 years left to run, % a year. As published by the Bundesbank for the month."
+            "description": "Yield on a German government bond with 10 years left to run, % a year. At the end of the month, as published by the Bundesbank."
           },
           {
             "name": "yield_15_year",
             "type": "number",
-            "description": "Yield on a German government bond with 15 years left to run, % a year. As published by the Bundesbank for the month. From June 1986."
+            "description": "Yield on a German government bond with 15 years left to run, % a year. At the end of the month, as published by the Bundesbank. From June 1986."
           },
           {
             "name": "yield_20_year",
             "type": "number",
-            "description": "Yield on a German government bond with 20 years left to run, % a year. As published by the Bundesbank for the month. From June 1986."
+            "description": "Yield on a German government bond with 20 years left to run, % a year. At the end of the month, as published by the Bundesbank. From June 1986."
           },
           {
             "name": "yield_30_year",
             "type": "number",
-            "description": "Yield on a German government bond with 30 years left to run, % a year. As published by the Bundesbank for the month. From January 2000."
+            "description": "Yield on a German government bond with 30 years left to run, % a year. At the end of the month, as published by the Bundesbank. From January 2000."
           }
         ]
       }
@@ -256,7 +256,10 @@
                   "format": "d"
                 },
                 "scale": {
-                  "domainMin": -1.5,
+                  "domain": [
+                    -1.5,
+                    6.2
+                  ],
                   "nice": false
                 }
               },
@@ -319,7 +322,10 @@
                   "format": "d"
                 },
                 "scale": {
-                  "domainMin": -1.5,
+                  "domain": [
+                    -1.5,
+                    6.2
+                  ],
                   "nice": false
                 }
               },
@@ -349,7 +355,7 @@
               "fontWeight": 600,
               "color": "#111827",
               "align": "right",
-              "dx": 4,
+              "dx": 0,
               "dy": -12
             },
             "encoding": {
@@ -372,7 +378,10 @@
                   "format": "d"
                 },
                 "scale": {
-                  "domainMin": -1.5,
+                  "domain": [
+                    -1.5,
+                    6.2
+                  ],
                   "nice": false
                 }
               },
@@ -387,7 +396,7 @@
     },
     {
       "name": "yield-curve",
-      "title": "In March 2020 lenders paid Germany to hold their money for 30 years. In December 2026 they earned almost 4%",
+      "title": "In March 2020 lenders paid Germany to hold their money for 30 years. In December 2026 they earned 3.8%",
       "description": "Yield by the number of years until the bond is repaid, % a year: 9 March 2020 and 23 December 2026.",
       "resources": [
         "daily"
