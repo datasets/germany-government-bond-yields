@@ -387,8 +387,8 @@
     },
     {
       "name": "yield-curve",
-      "title": "In March 2020 lenders paid Germany to hold their money for 30 years. Now they earn almost 4%",
-      "description": "Yield by the number of years until the bond is repaid, % a year: 9 March 2020 and the latest day.",
+      "title": "In March 2020 lenders paid Germany to hold their money for 30 years. In December 2026 they earned almost 4%",
+      "description": "Yield by the number of years until the bond is repaid, % a year: 9 March 2020 and 23 December 2026.",
       "resources": [
         "daily"
       ],
@@ -415,7 +415,7 @@
             ]
           },
           {
-            "filter": "datum.day == '2020-03-09' || datum.day == datum.last"
+            "filter": "datum.day == '2020-03-09' || datum.day == '2026-12-23'"
           },
           {
             "fold": [
@@ -539,7 +539,7 @@
           {
             "transform": [
               {
-                "filter": "datum.day == datum.last"
+                "filter": "datum.day == '2026-12-23'"
               }
             ],
             "mark": {
@@ -615,7 +615,7 @@
           {
             "transform": [
               {
-                "filter": "datum.day == datum.last && datum.m == 15"
+                "filter": "datum.day == '2026-12-23' && datum.m == 15"
               },
               {
                 "calculate": "utcFormat(datum.d, '%B %Y')",

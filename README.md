@@ -3,7 +3,7 @@ Germany's 10-year bond yield reached 3.69% on 28 September 2026, the highest sin
 ## What stands out
 
 - **Yields have eased a little since.** On 23 December 2026 the 10-year yield was 3.32%. A year earlier it was 2.9%, and at the end of 2021 it was still below zero.
-- **Long bonds pay the most.** The 30-year yield passed 4% at the start of October 2026 for the first time since April 2011.
+- **Long bonds pay the most.** The 30-year yield passed 4% at the end of September 2026, for the first time since April 2011.
 - **The 10-year yield was below zero on 802 working days** between June 2016 and March 2022.
 - **History puts 3.7% in its place.** The monthly figure was 11.3% in July 1974 and 9.2% in September 1990.
 
